@@ -1,6 +1,10 @@
 'use client'
 
-export default function Error({ reset }) {
+interface ErrorProps {
+  reset: () => void
+}
+
+export default function Error({ reset }: ErrorProps) {
   return (
     <div className="status error">
       <p>Impossible de charger la liste des Pokémon.</p>
