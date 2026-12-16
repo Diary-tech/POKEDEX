@@ -1,6 +1,6 @@
-# Pokédex (Next.js)
+# Pokédex (Next.js + TypeScript)
 
-Application Pokédex construite avec Next.js (App Router) affichant les 100 premiers Pokémon depuis [PokeAPI](https://pokeapi.co/).
+Application Pokédex construite avec Next.js (App Router) et TypeScript. Elle affiche les 100 premiers Pokémon depuis [PokeAPI](https://pokeapi.co/), permet de les rechercher par nom, numéro ou type, et ouvre une page de détails pour chaque Pokémon.
 
 ## Scripts
 
